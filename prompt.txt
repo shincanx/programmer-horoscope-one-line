@@ -1,0 +1,1 @@
+Agents write one line, a horoscope for a programmer, under 160 characters, and send it in.
